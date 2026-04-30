@@ -1,26 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap');
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+  /* Blackburn brand green (from logo) */
+  --green-900: #1e3328;
+  --green-800: #2d4a38;   /* primary accent */
+  --green-700: #3a5a46;
+  --green-100: #eef4f0;
+  --green-50:  #f4f8f5;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* Warm neutrals (DAC system) */
+  --bg:        #f8f6f2;
+  --surface:   #ffffff;
+  --border:    #e4e0d8;
+  --border-strong: #ccc8c0;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Text */
+  --text-primary:   #1a1a18;
+  --text-secondary: #4a4a45;
+  --text-muted:     #a8a49c;
+
+  /* Status */
+  --paid-bg:   #eef4f0;
+  --paid-text: #1e4d30;
+  --late-bg:   #fdf0ef;
+  --late-text: #c0392b;
+  --due-bg:    #fef9e6;
+  --due-text:  #8a7a1a;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: 'Cormorant Garamond', serif;
+  letter-spacing: 0.02em;
+}
+
+.mono {
+  font-family: 'DM Mono', monospace;
+  letter-spacing: 0.05em;
+}
+
+.label {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
 }
